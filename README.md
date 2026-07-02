@@ -2,7 +2,7 @@ Flipkart Sales Analytics Dashboard
 
 Project Overview
 
-This project focuses on visualizing Flipkart sales data to derive actionable business insights. It provides a comprehensive view of revenue trends, regional sales performance, and product category popularity. Designed as a foundational data analysis project, it demonstrates the ability to transform raw e-commerce data into interactive and meaningful visualizations.
+This project was developed five months ago as a foundational step in my data analytics journey. It focuses on visualizing Flipkart sales data to derive actionable business insights. It provides a comprehensive view of revenue trends, regional sales performance, and product category popularity. Designed as a foundational data analysis project, it demonstrates the ability to transform raw e-commerce data into interactive and meaningful visualizations.
 
 Key Visualizations & Metrics
 
@@ -30,3 +30,7 @@ Mastering Data Visualization best practices.
 Implementing Time-Intelligence (Date hierarchies) in Power BI.
 
 Developing clean, user-friendly dashboard layouts for business reporting.
+
+Note: This project is a testament to my continuous learning process and my dedication to improving my data analysis capabilities over time.
+
+
